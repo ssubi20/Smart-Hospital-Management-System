@@ -1,54 +1,109 @@
-🏥 Smart Hospital – Patient Management & Risk Prediction System
+# 🏥 Smart Hospital – Patient Management & Risk Prediction System
 
-A full-stack web application that automates hospital patient triage by analyzing vital parameters and dynamically classifying patients into risk levels (Critical, High, Medium, Low).
+A full-stack web application that automates hospital patient triage by analyzing vital parameters and dynamically classifying patients into risk levels such as **Critical, High, Medium, and Low**.
 
-🚑 Features
+---
 
-🧑‍⚕️ Patient Management
-Add, view, update, and delete patient records
+## 🚑 Features
 
-📊 AI-Based Risk Prediction
-Automatic risk score calculation based on age, blood pressure, blood sugar, and symptoms
+- 🧑‍⚕️ **Patient Management**  
+  Add, view, update, and delete patient records  
 
-⚠️ Priority Classification
-Patients categorized as Critical, High, Medium, or Low risk
+- 📊 **AI-Based Risk Prediction**  
+  Automatic risk score calculation using age, BP, sugar, and symptoms  
 
-📈 Dashboard Overview
-Real-time statistics of total patients and risk distribution
+- ⚠️ **Priority Classification**  
+  Critical / High / Medium / Low  
 
-📉 Analytics & Visualization
-Pie chart for priority distribution and bar chart for risk score comparison
+- 📈 **Dashboard Overview**  
+  Real-time patient statistics  
 
-🔍 Search & Filter
-Search patients by name and filter by priority level
+- 📉 **Analytics & Visualization**  
+  Pie chart and bar chart for risk distribution  
 
-🔄 Dynamic Recalculation
-Risk score and priority update automatically when patient data changes
+- 🔍 **Search & Filter**  
+  Search patients and filter by priority  
 
-🛠️ Technology Stack
-Frontend
+- 🔄 **Dynamic Risk Recalculation**  
+  Risk updates automatically when vitals change  
 
-React.js
+---
 
-Axios
+## 🛠 Technology Stack
 
-Bootstrap
+### Frontend
+- React.js  
+- Axios  
+- Bootstrap  
+- Chart.js  
 
-Chart.js
+### Backend
+- Node.js  
+- Express.js  
+- Mongoose  
 
-Backend
+### Database
+- MongoDB
 
-Node.js
+## 🧠 Risk Calculation Logic
 
-Express.js
+### Risk score is calculated using rule-based logic:
 
-Mongoose
+- Age > 60 → +20  
+- BP > 140 → +20  
+- Sugar > 200 → +20  
+- Chest pain → +30  
+- Fever → +10  
 
-Database
+### Priority Mapping
 
-MongoDB
+- **Score ≥ 80** → Critical  
+- **Score ≥ 50** → High  
+- **Score ≥ 20** → Medium  
+- **Score < 20** → Low  
 
-📂 Project Structure
+---
+
+## 🖥️ Usage
+
+- Add patient details using the UI form  
+- System calculates risk and assigns priority automatically  
+- Dashboard updates in real time  
+- Update patient vitals to dynamically recalculate risk  
+- Visualize patient data using charts  
+- Search, filter, or delete patient records  
+
+---
+
+## 🔮 Future Enhancements
+
+- Integration with IoT health monitoring devices  
+- Machine learning–based risk prediction  
+- Role-based authentication (Doctor/Admin)  
+- Real-time updates using WebSockets  
+- Cloud deployment (AWS/Azure)  
+
+---
+
+## 🎓 Academic Relevance
+
+### This project demonstrates:
+
+- Full-stack web development  
+- REST API design  
+- Healthcare data modeling  
+- Automated decision support systems  
+- Data visualization for clinical insights  
+
+---
+
+## 📜 License
+
+This project is developed for **educational and research purposes**.
+
+## 📂 Project Structure
+
+```text
 smart-hospital/
 ├── backend/
 │   ├── models/
@@ -68,101 +123,7 @@ smart-hospital/
 │   ├── public/
 │   └── package.json
 │
-└── README.md
-⚙️ Installation
-1️⃣ Backend Setup
-cd backend
-npm install
+└── README.md educational and research purposes.
 
-Create .env file:
 
-MONGO_URL=mongodb://127.0.0.1:27017/hospital
 
-Run backend server:
-
-node server.js
-
-Backend runs at:
-
-http://localhost:5000
-2️⃣ Frontend Setup
-cd frontend
-npm install
-npm start
-
-Frontend runs at:
-
-http://localhost:3000
-🔗 API Endpoints
-Method	Endpoint	Description
-GET	/api/patients	Fetch all patients
-POST	/api/patients/add	Add new patient
-PUT	/api/patients/:id	Update patient & recalculate risk
-DELETE	/api/patients/:id	Delete patient
-🧠 Risk Calculation Logic
-
-Risk score is calculated using rule-based logic:
-
-Age > 60 → +20
-
-BP > 140 → +20
-
-Sugar > 200 → +20
-
-Chest pain → +30
-
-Fever → +10
-
-Priority Mapping:
-
-Score ≥ 80 → Critical
-
-Score ≥ 50 → High
-
-Score ≥ 20 → Medium
-
-Score < 20 → Low
-
-🖥️ Usage
-
-Add patient details using the UI form
-
-System calculates risk and assigns priority automatically
-
-Dashboard updates in real time
-
-Update patient vitals to dynamically recalculate risk
-
-Visualize patient data using charts
-
-Search, filter, or delete patient records
-
-🔮 Future Enhancements
-
-Integration with IoT health monitoring devices
-
-Machine learning–based risk prediction
-
-Role-based authentication (Doctor/Admin)
-
-Real-time updates using WebSockets
-
-Cloud deployment (AWS/Azure)
-
-🎓 Academic Relevance
-
-This project demonstrates:
-
-Full-stack web development
-
-REST API design
-
-Healthcare data modeling
-
-Automated decision support systems
-
-Data visualization for clinical insights
-
-📜 License
-
-This project is developed for educational and research purposes.
